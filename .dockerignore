@@ -1,0 +1,8 @@
+# flyctl launch added from .gitignore
+**/.env
+**/data
+**/*.pdf
+**/__pycache__
+**/*.pyc
+**/.DS_Store
+fly.toml

@@ -1,0 +1,25 @@
+app = 'rag-eval-framework'
+primary_region = 'sin'
+
+[build]
+
+[env]
+  TRANSFORMERS_CACHE = '/cache'
+  HF_HOME = '/cache'
+  SENTENCE_TRANSFORMERS_HOME = '/cache'
+
+[http_service]
+  internal_port = 8501
+  force_https = true
+  auto_stop_machines = true
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[vm]]
+  memory = '2gb'
+  cpu_kind = 'shared'
+  cpus = 1
+
+[mounts]
+  source = 'rag_model_cache'
+  destination = '/cache'
