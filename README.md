@@ -168,7 +168,17 @@ ollama pull llama3.1:8b
 # set LLM_PROVIDER=ollama in .env
 streamlit run dashboard/app.py
 ```
+---
+## Dashboard results:
 
+### Query Page
+![1778332950932](image/README/1778332950932.png)
+
+### Evaluation Metrics
+![1778332828506](image/README/1778332828506.png)
+
+### Query History
+![1778332995972](image/README/1778332995972.png)
 ---
 
 ## Production Deployment
